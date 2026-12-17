@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://developers.rasayel.io/sitemap.xml

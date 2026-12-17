@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://developers.rasayel.io/introduction/welcome</loc></url>
+  <url><loc>https://developers.rasayel.io/introduction/quickstart</loc></url>
+  <url><loc>https://developers.rasayel.io/introduction/identifying-yourself-as-an-app-user</loc></url>
+  <url><loc>https://developers.rasayel.io/graphql/api</loc></url>
+  <url><loc>https://developers.rasayel.io/graphql/working-with-graphql</loc></url>
+  <url><loc>https://developers.rasayel.io/graphql/pagination</loc></url>
+  <url><loc>https://developers.rasayel.io/graphql/rate-limiting</loc></url>
+  <url><loc>https://developers.rasayel.io/common-api-queries/introduction</loc></url>
+  <url><loc>https://developers.rasayel.io/common-api-queries/list-all-conversations</loc></url>
+  <url><loc>https://developers.rasayel.io/common-api-queries/fetch-a-single-conversation</loc></url>
+  <url><loc>https://developers.rasayel.io/common-api-queries/list-all-contacts</loc></url>
+  <url><loc>https://developers.rasayel.io/common-api-queries/attaching-a-file-to-a-message</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/introduction</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/conversation-created</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/conversation-opened</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/conversation-closed</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/conversation-assigned</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/conversation-snoozed</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/message-created</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/message-updated</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/mention-created</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/channel-user-created</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/conversation-tag-created</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/conversation-tag-deleted</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/channel-user-tag-created</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/channel-user-tag-deleted</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/chatbot-flow-started</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/chatbot-flow-ended</loc></url>
+  <url><loc>https://developers.rasayel.io/webhooks/whatsapp-flow-response-state-created</loc></url>
+  <url><loc>https://developers.rasayel.io/useful-scripts/introduction</loc></url>
+  <url><loc>https://developers.rasayel.io/useful-scripts/finding-a-single-conversation</loc></url>
+  <url><loc>https://developers.rasayel.io/useful-scripts/exporting-all-conversations</loc></url>
+  <url><loc>https://developers.rasayel.io/useful-scripts/bulk-assigning-conversations-to-a-teammate</loc></url>
+  <url><loc>https://developers.rasayel.io/rest-api/check-our-rest-api-docs</loc></url>
+</urlset>

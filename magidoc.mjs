@@ -15,14 +15,14 @@ export default {
     template: 'carbon-multi-page',
     staticAssets: fileURLToPath(new URL('./assets', import.meta.url)),
     options: {
-      appTitle: 'Rasayel Developer Documentation',
+      appTitle: 'Rasayel Developers',
       appLogo: '/logo-shape.svg',
       appFavicon: '/favicon.ico',
       customStyles: ['/rasayelStyle.css'],
       pages: pages,
       siteMeta: {
-        description: 'The API Documentation for Rasayel',
-        keywords: 'whatsapp, sms, api, rasayel, graphql, facebook, instagram',
+        description:
+          'Developer docs for Rasayel, the WhatsApp platform for B2B sales teams. Connect Rasayel to your CRM and tools with the GraphQL API and webhooks.',
       },
       queryGenerationFactories: {
         Phone: '+353800000000',

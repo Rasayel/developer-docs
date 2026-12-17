@@ -1,0 +1,16 @@
+# Keep the auto-generated GraphQL reference out of search indexes.
+# These pages stay crawlable (do NOT add them to robots.txt), so crawlers
+# and coding agents can still read them and follow their links.
+# The hand-written guides are not listed here and stay indexable.
+
+/queries/*
+  X-Robots-Tag: noindex, follow
+
+/mutations/*
+  X-Robots-Tag: noindex, follow
+
+/subscriptions/*
+  X-Robots-Tag: noindex, follow
+
+/types/*
+  X-Robots-Tag: noindex, follow
